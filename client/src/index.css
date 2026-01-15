@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Japandi Palette */
+    --background: 44 20% 95%;
+    --foreground: 0 0% 18%;
+    --card: 44 20% 98%;
+    --card-foreground: 0 0% 18%;
+    --popover: 44 20% 98%;
+    --popover-foreground: 0 0% 18%;
+    --primary: 41 38% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 44 22% 87%;
+    --secondary-foreground: 0 0% 18%;
+    --muted: 44 20% 92%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 43 27% 76%;
+    --accent-foreground: 0 0% 18%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 44 22% 87%;
+    --input: 44 22% 87%;
+    --ring: 41 38% 55%;
+    --radius: 0.5rem;
+  }
+
+  html {
+     -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 14px; /* Default for mobile */
+  }
+
+  @screen md {
+    body {
+        font-size: 16px; /* Larger for desktop */
+    }
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
+
+@layer utilities {
+    .glass {
+        @apply bg-white/70 backdrop-blur-xl border border-white/20;
+    }
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
+/* Custom transitions for premium feel */
+.page-transition {
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

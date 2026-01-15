@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 60" fill="none">
+  <!-- 
+    Japandi Aesthetic Logo
+    - Font: Serif for "CARPET", Sans-serif for "HOME DECOR" for contrast
+    - Minimalist geometry
+    - Earthy tones
+  -->
+  
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&amp;family=Lato:wght@300&amp;display=swap');
+    </style>
+  </defs>
+
+  <!-- Symbol: Minimalist Abstract House/Weave -->
+  <path d="M25 45 L40 15 L55 45" stroke="#2D2D2D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="32" y="32" width="16" height="13" stroke="#B89B5E" stroke-width="1.5" fill="none"/>
+
+  <!-- Main Text "CARPET" - Serif, Bold, Dark -->
+  <!-- Falling back to system fonts to ensure rendering if external fonts fail, but ideally Playfair Display -->
+  <text x="75" y="40" font-family="'Times New Roman', serif" font-weight="bold" font-size="28" letter-spacing="2" fill="#2D2D2D">CARPET</text>
+
+  <!-- Secondary Text "HOME DECOR" - Sans-serif, Light, Spaced out -->
+  <text x="215" y="40" font-family="'Arial', sans-serif" font-weight="300" font-size="14" letter-spacing="4" fill="#555">HOME DECOR</text>
+  
+  <!-- Accent Line -->
+  <line x1="75" y1="50" x2="350" y2="50" stroke="#B89B5E" stroke-width="0.5" />
+</svg>
